@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Zakon Joannitów 2026</title>
+</head>
+<body>
+  <h1>Archiwum Zakonu Joannitów</h1>
+  <p>Alternatywna historia – rok 2026</p>
+
+  <h2>Operacja Malta</h2>
+  <p>Zakon rozpoczyna działania mające na celu odzyskanie Malty...</p>
+</body>
+</html>
